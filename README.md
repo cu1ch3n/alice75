@@ -2,7 +2,7 @@
 
 A macOS keymap for the FEKER Alice75 with one-tap capture, forward delete, and voice controls.
 
-![Alice75 with Del highlighted beside the knob for screenshots and the right column marked for forward delete, ask, translate, and dictate, from top to bottom.](assets/alice75.png)
+![Alice75 with Del highlighted beside the knob for screenshots and the right column marked for forward delete, ask, translate, and dictate, from top to bottom.](assets/alice75-line.png)
 
 | Physical key | Sends | Action |
 | --- | --- | --- |
