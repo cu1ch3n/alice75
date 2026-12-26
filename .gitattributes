@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Preserve the manufacturer's original VIA definition byte for byte.
+Alice75/Alice75.json -text whitespace=cr-at-eol

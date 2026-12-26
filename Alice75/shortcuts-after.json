@@ -1,0 +1,17 @@
+{
+  "dictationMode": [
+    "LeftOption+LeftCtrl",
+    "F16"
+  ],
+  "askAnythingMode": [
+    "Fn+Space",
+    "F18"
+  ],
+  "translationMode": [
+    "Fn+LeftShift",
+    "F17"
+  ],
+  "pasteLastTranscript": [
+    "Ctrl+Cmd+V"
+  ]
+}
